@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects | Tanvi's Resume</title>
+        <link rel ="stylesheet" href = "index.css" type ="text/css">
+    </head>
+    <body>
+        <div id = "page-wrapper">
+            <header>
+                <h1>Tanvi's Online Resume</h1>
+                <p>Online diplay of Tanvi's projects</p>
+            </header>
+            <div id="container">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="leadership.html">Leadership</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <h2>Projects</h2>
+                      <div class="project-list">
+                        <h3>Budgeting Optimization Web App (BUdget)</h3>
+                        <h4><em>BU Spark Campus Solutions Challenge | Oct-Nov 2024</em></h4>
+                        <p>
+                        Developed a responsive React-based budgeting tool with AI-driven optimization, offering personalized spending 
+                        recommendations and real-time notifications for seamless UX.
+                        </p>
+                        <a href="https://github.com/tanviii6/BUdget.git">GitHub Link</a>
+                    </div>
+                    <br>
+                
+                    <div class="project-list">
+                        <h3>JavaScript Calculator</h3>
+                        <h4><em>CS391 MP-1 problem | Sept 2025</em></h4>
+                        <p>
+                        Developed a responsive HTML, CSS, JavaScript based calculator that performs 5 set of arithmetic operations.
+                        </p>
+                    </div>
+                     <div id="calculator">
+                        <h3 class = "calc-text">JavaScript Calculator</h3>
+                        <div id = "input">
+                            <label for = "one" class = "calc-text"> Number 1 </label><input id = "one">
+                            <br>
+                            <label for = "two" class = "calc-text">  Number 2 </label><input id = "two">
+                        </div>
+                        <div id ="functions">
+                            <p class = "calc-text">(Select a function)</p>
+                            <button onclick = "doAdd()">+</button>
+                            <button onclick = "doSubtract()">-</button>
+                            <button onclick = "doMultiply()">*</button>
+                            <button onclick = "doDivide()">/</button>
+                            <button onclick = "doPower()">**</button>
+                            <button onclick = "doClear()">Clear</button>
+                            <h3 id = "output"> </h3>
+                        </div>
+                    </div>  
+                </main>
+            </div>
+            <footer>
+                <p>All rights reserved &#169</p>
+            </footer>
+        </div>
+        <script src = "index.js"></script>
+        
+    </body>
+</html>
